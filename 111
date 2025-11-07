@@ -1,0 +1,4 @@
+mkdir countries_app
+cd countries_app
+npm init -y
+npm install express sqlite3 cors
